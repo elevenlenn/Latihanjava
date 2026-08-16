@@ -1,0 +1,53 @@
+<!DOCtype html>
+
+<html>
+
+ <title>Exercise 2</title>
+  <head>
+    <h1>=====Welcome=====</h1>
+    <h2>Add to Cart First!</h2>
+  </head>
+  <body>
+    <p>Caffe: $5<gap></gap> <button onclick="
+    Quantity += 5;
+    console.log(`Total cost: $${Quantity}`);
+    ">Add to Cart</button><gap>
+    <button onclick="
+    Quantity *= 3;
+    console.log(`Total cost: $${Quantity}`);
+    ">+3</button></p>
+
+    <p>Bagels: $3<gap></gap> <button onclick="
+    Quantity += 3;
+    console.log(`Total cost: $${Quantity}`);
+    ">Add to Cart</button><gap></gap>
+    <button onclick="
+    Quantity *= 3;
+    console.log(`Total cost: $${Quantity}`);
+    ">+3</button></p>
+
+    <p>Soup: $9<gap></gap> <button onclick="
+    Quantity += 9;
+    console.log(`Total cost: $${Quantity}`);
+    ">Add to Cart</button><gap></gap>
+    <button onclick="
+    Quantity *= 3;
+    console.log(`Total cost: $${Quantity}`);
+    ">+3</button></p>
+    
+    <p><button onclick="
+    console.log(`Total cost: $${Quantity}`);
+    alert(`Total cost: $${Quantity}`);
+    ">My Cart</button><gap></gap>
+    <button onclick="
+    Quantity = 0;
+    console.log(`Total cost : $${Quantity}`);
+    ">Clear</button></p>
+    
+   <script>
+   let Quantity = 0;
+   
+   </script>
+  </body>
+  
+</html>
